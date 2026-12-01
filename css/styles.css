@@ -48,6 +48,10 @@ h2 {
   font-weight: 400;
 }
 
+details {
+  background: #54857d40;
+}
+
 .header {
   position: sticky;
   top: 0;
@@ -217,10 +221,6 @@ h2 {
   border: none;
   outline: none;
   transition: 0.4s;
-}
-
-.details {
-  background: #54857d40;
 }
 
 .section {
