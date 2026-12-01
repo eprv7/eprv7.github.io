@@ -208,6 +208,17 @@ h2 {
 }
 .button:hover { transform: translateY(-1px); box-shadow: 0 10px 30px #4dade933; }
 
+.accordion {
+  background-color: var(--card);
+  cursor: pointer;
+  padding: 18px;
+  width: 100%;
+  text-align: left;
+  border: none;
+  outline: none;
+  transition: 0.4s;
+}
+
 .section {
   max-width: 1100px;
   margin: 0 auto;
