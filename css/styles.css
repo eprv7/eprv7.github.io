@@ -218,7 +218,7 @@ details > :not(summary) {
   display: inline-flex; align-items: center; gap: 10px;
   background: linear-gradient(135deg, #66b2b6, #597ca2);
   color: var(--text);
-  border: 2px solid #c93b23; /* old blue 294e7140 */
+  border: 2.5px solid #c93b23; /* old blue 294e7140 */
   padding: 12px 16px;
   border-radius: 12px;
   font-weight: 700;
