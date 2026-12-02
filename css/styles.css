@@ -53,6 +53,7 @@ details {
   border: none;
   border-radius: 12px;
   overflow: hidden;
+  gap: 10px;
 }
 
 details summary {
@@ -68,13 +69,14 @@ details summary::-webkit-details-marker {
   display: none;
 }
 
-details summary::after {
-  content: "▾";
+details summary::before {
+  content: "▸";
+  display: inline-block;
   transition: transform 0.2s ease;
 }
 
-details[open] summary::after {
-  transform: rotate(180deg);
+details[open] summary::before {
+  transform: rotate(90deg);
 }
 
 details > :not(summary) {
