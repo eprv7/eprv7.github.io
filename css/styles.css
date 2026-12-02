@@ -64,9 +64,22 @@ details summary {
   transition: background 0.2s ease;
 }
 
+details summary::-webkit-details-marker {
+  display: none;
+}
+
+details summary::after {
+  content: "▾";
+  transition: transform 0.2s ease;
+}
+
+details[open] summary::after {
+  transform: rotate(180deg);
+}
+
 details > :not(summary) {
   margin: 0 12px 12px;
-  background: var(--card);
+  /* background: var(--card); */
   padding: 14px 16px;
   border: 2.5px solid #54857d40;
   border-radius: 12px;
