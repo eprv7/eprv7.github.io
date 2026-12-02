@@ -63,6 +63,7 @@ details summary {
   /* list-style: none; */
   display: flex;
   transition: background 0.2s ease;
+  font-weight: 700;
 }
 
 details summary::-webkit-details-marker {
