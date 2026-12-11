@@ -283,7 +283,7 @@ details > :not(summary) {
 
 .card h3 { margin: 0 0 10px; font-family: 'Changa One', system-ui, sans-serif; }
 .card p { margin: 0 0 10px; }
-.card ul { margin: 0; padding-left: 18px; }
+.card ul { margin: 0; padding-left: 18px; line-height: 1.5;}
 
 .full { grid-column: span 12; }
 
